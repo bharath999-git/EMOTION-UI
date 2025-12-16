@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: all 0.4s ease;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Base layout */
+.app {
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+/* Webcam */
+video {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+/* Controls */
+.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Emotion Themes */
+
+/* Neutral */
+body.neutral {
+  background: #e5e7eb;
+}
+body.neutral .app {
+  background: #ffffff;
+}
+
+/* Happy */
+body.happy {
+  background: #fff7cc;
+}
+body.happy .app {
+  background: #fff1a8;
+}
+
+/* Sad */
+body.sad {
+  background: #dbeafe;
+}
+body.sad .app {
+  background: #eff6ff;
+}
+
+/* Focused */
+body.focused {
+  background: #111827;
+  color: #e5e7eb;
+}
+body.focused .app {
+  background: #1f2933;
+}
+
+/* Stressed */
+body.stressed {
+  background: #ede9fe;
+}
+body.stressed .app {
+  background: #f5f3ff;
+}

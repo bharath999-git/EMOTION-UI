@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Emotion-Based Adaptive UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="neutral">
+
+  <div class="app">
+    <h1 id="title">Welcome</h1>
+    <p id="message">
+      Your interface adapts based on your emotion.
+    </p>
+
+    <!-- Webcam -->
+    <video id="webcam" autoplay muted></video>
+
+    <!-- Debug panel (for demo & evaluation) -->
+    <div class="controls">
+      <button onclick="setEmotion('happy')">Happy</button>
+      <button onclick="setEmotion('sad')">Sad</button>
+      <button onclick="setEmotion('focused')">Focused</button>
+      <button onclick="setEmotion('stressed')">Stressed</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
